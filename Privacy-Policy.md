@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Your privacy is important to us. It is Brandworthy, LLC's policy to respect your privacy regarding any information we may collect from you through our app, Flashy Flash Cards.
 We only ask for personal information when we truly need it to provide a service to you. We collect it by fair and lawful means, with your knowledge and consent. We also let you know why we’re collecting it and how it will be used.
 

@@ -1,1 +1,2 @@
-Welcome to the simple-flash-cards wiki!
+[Privacy Policy](https://github.com/bookis/simple-flash-cards/wiki/Privacy)
+[Support](https://github.com/bookis/simple-flash-cards/wiki/Support)
